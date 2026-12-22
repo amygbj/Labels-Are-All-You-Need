@@ -36,7 +36,7 @@ Traditional HR screening systems exhibit remarkable zero-shot rejection capabili
 ## Paper / 论文文件
 
 - [English PDF](./labels are all you need(english).pdf)
-
+- [中文PDF](./labels are all you need_cn.pdf)
 
 
 ## Co-authors & Affiliations

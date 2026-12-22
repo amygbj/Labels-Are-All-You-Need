@@ -45,10 +45,10 @@ Traditional HR screening systems exhibit remarkable zero-shot rejection capabili
 - **Rex E. Moka（Moka 正则宗师）** — School of Moka Template Engineering, Cold Palace University（莫卡模板工程学院 · 冷宫大学）
 - **I. Read Noreply（已读不回居士）** — Cold Palace Cluster (0×A100)（冷宫集群 0×A100）
 - **Zip N. Never（永不解压·齐普）** — Institute of Unopened Attachments (IUA)（未解压附件研究所）
-- **Topi A. Alumni（校友捞人·托皮）** — Top2 Alumni Cross-Attention Lab（Top2 校友交叉注意力实验室）
+- **Topi A. Alumni（Top2校友·托皮）** — Top2 Alumni Cross-Attention Lab（Top2 校友交叉注意力实验室）
 - **C. T. Dropout 211（211 劝退·西提）** — Department of 211 Exclusion & Context Dropout（211 排除与上下文丢弃系）
 - **Tenny Secund（十秒·塞肯德）** — Key Laboratory of Ten-Second Rejection, Ministry of Labels（标签部 · 十秒拒稿重点实验室）
-- **Null A. Hundred（百卡归零·努尔）** — Long Beach of Moka, Cold Palace Cluster (0×A100)（莫卡长滩 · 冷宫集群 0×A100）
+- **Null A. Hundred（零卡百·努尔）** — Long Beach of Moka, Cold Palace Cluster (0×A100)（莫卡长滩 · 冷宫集群 0×A100）
 - **Fat Fish（大肥鱼）** — Cyber Rice Lab (`fat.fish@rice.0gpu.edu`)（赛博白饭实验室）
 
 **Funding:** Partially supported by fatFish and the Cold Palace GPU Cluster (0×A100); Cyber Rice Lab (white rice) provides non-GPU nutritional support.
